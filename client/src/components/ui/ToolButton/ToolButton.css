@@ -1,0 +1,38 @@
+.tool-button {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border: none;
+  border-radius: 18px;
+
+  background: transparent;
+
+  color: var(--text-secondary);
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.tool-button:hover {
+  background: var(--surface-hover);
+
+  color: var(--text-primary);
+
+  transform: translateY(-2px);
+}
+
+.tool-button.active {
+
+  background: var(--primary);
+
+  color: white;
+
+  box-shadow:
+    0 0 12px rgba(88,101,242,.45);
+
+}

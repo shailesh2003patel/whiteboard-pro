@@ -1,5 +1,5 @@
-function Home() {
-  return <h1>WhiteBoard Pro</h1>;
-}
+import AppLayout from "../components/layout/AppLayout";
 
-export default Home;
+export default function Home() {
+  return <AppLayout />;
+}
